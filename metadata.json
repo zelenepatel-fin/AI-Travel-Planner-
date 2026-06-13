@@ -1,0 +1,6 @@
+{
+  "name": "WanderWise",
+  "description": "India's AI-powered travel companion. Tailored for Indian travellers first, but globally usable.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
